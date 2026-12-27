@@ -88,7 +88,7 @@ run_issue() {
     --base develop \
     --head "$branch" \
     --title "$pr_title" \
-    --body "Closes #$num - Implemented by Claude Code" \
+    --body "Closes #$num" \
     --assignee AmosBunde 2>/dev/null || log "PR may already exist"
 
   # 6. Auto-merge
